@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,45:2563eb,100:22c55e&text=kknotsleepy&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Building%20useful%20AI%20tools%20and%20clean%20software&descAlignY=58&descSize=15" alt="Profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,45:2563eb,100:22c55e&text=kris&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Building%20useful%20AI%20tools%20and%20clean%20software&descAlignY=58&descSize=15" alt="Profile banner" />
 
 <p>
   <a href="https://github.com/kris2024kris-max">
