@@ -13,7 +13,7 @@
 
 </div>
 
-## Hi, I am kknotsleepy
+## Hi, I am kris
 
 I like turning ideas into small, useful products: AI-assisted tools, practical backends, and experiments that make everyday work feel lighter.
 
